@@ -202,3 +202,23 @@ Once your editor has published a _Blog Post, Project_, or _Series_, meet back wi
 
 ***
 
+## Final Notes
+
+We’ve pretty much gone over the majority of Hiko’s system in the previous tutorials. We’ll finish this tutorial with a few bits and pieces you might find useful.
+
+### Setting Up Your Portfolio
+* Once you’ve produced some amazing articles in Hiko that have been reviewed and published by your editor, you may want to be able to show off to friends, family, colleagues and potential employers your body of work. 
+* To get this done, head to the _Profile_ page via the link on the sidebar.
+* We looked at the _Featured Posts, Projects_ and _Series_ sections briefly at the start of the tutorial when we were customising our profile. Now that we’ve got some work to feature, let’s look at how to use them.
+
+#### Featured Posts
+* Having completed the _Series_ tutorial, you will probably recognise the lists we used to select our _Series Components_; in fact, the process is pretty much exactly the same.
+![Featured posts, projects and series fields](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_ProfilePortfolio.png)
+   * Hovering over an article in the list allows us to add it to those which will be featured on our profile page. We can add up to four _Blog Posts, Projects_ and _Series_ to promote on our portfolio.
+   * By hovering over those in the right column, we can drag-and-drop to rearrange them to taste.
+   * Once you’re satisfied with the articles you want to feature, be sure to click the _Update Profile_ button to confirm your changes.
+
+* If you want to see how you’re portfolio is looking, or if you want to share it with others, you can access this directly via your _Profile_ page at the _View Portfolio_ link.\
+![View portfolio link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_ProfileViewLink.png)
+* This will redirect you to your publicly accessible portfolio, now updated with your work.
+![Portfolio page accessible to the public](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_ProfilePage.png)
