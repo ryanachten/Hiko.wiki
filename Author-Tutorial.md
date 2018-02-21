@@ -40,3 +40,33 @@ Before we get into writing some actual content using the Hiko system, we’re go
 ![Hiko Dashboard screen](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_DashboardNoContent.png)
 * At the _Profile_ page, we can decide how our profile and portfolio appears to the public and other users of the Hiko system. The _website_ field refers to your own personal website - you can leave this blank if you want.
 ![Hiko Profile page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_ProfileInfo.png)
+* Feel free to customise this how you see fit and scroll down and click _Update Profile_ to confirm your changes. Don’t worry about the _Featured Posts, Projects_ and _Series_ at this stage; we’ll come back to that once we’ve got some work to show.
+
+### Accessing Your Dashboard
+* The _Dashboard_ is the landing page you may have been redirected to earlier after logging in. Here you are able to see the current status of your various articles. Before we get into actually creating some articles of our own, it might be a good idea to introduce some key concepts underlying the Hiko system.
+![Hiko Dashboard page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_DashboardWithContent.png)
+
+#### Types of articles
+* In the image above we can see three rows dedicated to the different types of articles Hiko allows for: _Blog Posts, Projects_ and _Series_
+  * **Blog Posts**
+    * Are articles which may be used for short-form textual pieces - be it a social media announcement, poetry, or short story.
+    * Try to keep your blog posts to under 500 words; if you find yourself exceeding this, perhaps a _Project_, would be a more appropriate medium.
+  * **Projects**
+    * These are the primary medium of the Hiko platform; you may use _Projects_ for any written purpose; essays, creative works, scholarly articles - the choice is yours.
+  * **Series**
+    * Are collections of _Blog Posts, Projects_ and even other _Series_ which are connected to a central theme. These may be also used to produce works comprised of multiple parts, such as zines, essay collections or periodicals.
+
+#### Editorial Workflow
+* Within the rows of different types of articles, you will also be able to see three column headings: _Drafted, Pending,_ and _Published_. These each refer to various parts of Hiko’s editorial workflow authors use to publish their work.
+![Hiko editorial workflow](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorialWorkflow.png)
+1. **Draft**
+  * The draft stage refers to any article you are currently writing and have not yet submitted for review (think work in progress). When you are satisfied with the article, you can submit it for review by an editor.
+2. **Pending**
+  * Once you have submitted your work for review by an editor, they may either consider it ready to be published or identify issues and send it back to you for further revisions (where the article will once again become a _Draft_).
+3. **Published**
+  * Any articles an editor feels is ready to become publicly accessible will be published. Once published, you can share your work with others and add it to your portfolio via your _Profile_.
+
+Now that you’ve got a feel for how Hiko works, let's get into some actual writing.
+
+***
+
