@@ -60,11 +60,11 @@ Before we get into writing some actual content using the Hiko system, we’re go
 * Within the rows of different types of articles, you will also be able to see three column headings: _Drafted, Pending,_ and _Published_. These each refer to various parts of Hiko’s editorial workflow authors use to publish their work.
 ![Hiko editorial workflow](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorialWorkflow.png)
 1. **Draft**
-  * The draft stage refers to any article you are currently writing and have not yet submitted for review (think work in progress). When you are satisfied with the article, you can submit it for review by an editor.
+   * The draft stage refers to any article you are currently writing and have not yet submitted for review (think work in progress). When you are satisfied with the article, you can submit it for review by an editor.
 2. **Pending**
-  * Once you have submitted your work for review by an editor, they may either consider it ready to be published or identify issues and send it back to you for further revisions (where the article will once again become a _Draft_).
+   * Once you have submitted your work for review by an editor, they may either consider it ready to be published or identify issues and send it back to you for further revisions (where the article will once again become a _Draft_).
 3. **Published**
-  * Any articles an editor feels is ready to become publicly accessible will be published. Once published, you can share your work with others and add it to your portfolio via your _Profile_.
+   * Any articles an editor feels is ready to become publicly accessible will be published. Once published, you can share your work with others and add it to your portfolio via your _Profile_.
 
 Now that you’ve got a feel for how Hiko works, let's get into some actual writing.
 
