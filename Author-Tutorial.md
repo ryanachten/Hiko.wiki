@@ -137,6 +137,7 @@ If you ever want to go back and edit a previous post, check its status, or view 
 * **Note:** before sending your request, be sure to save your draft and exit out of the article. 
 If you are writing when the editor attempts to add a co-author, you may be kicked off the article; the article should automatically save-  however, it is better to be safe than sorry.
 * If you see the warning _‘*Name of editor* is currently editing’_ above your article in _All Posts/Projects/Series_ - avoid editing the article; they are probably adding your co-author, or reviewing your work.
+
 ![Editor is currently editing warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_CoauthorEditorEditing.png)
 * Once you see your co-author listed as an _Author_ of the article, you will know that your collaborator has been successfully added.
 ![Author successfully added](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_CoauthorAuthorAdded.png)
