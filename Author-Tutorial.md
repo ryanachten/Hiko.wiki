@@ -97,3 +97,69 @@ If you ever want to go back and edit a previous post, check its status, or view 
 ***
 
 ## Creating a Project
+* Since we have mastered the basics of writing with the Hiko system, we’re now going to go over creating a _Project_.
+* The functionality for _Projects_ is largely the same as what we just covered in our _Blog Post_ section, however, there are some areas we glossed over or specific to _Projects_ which we will discuss in this section.
+
+### Writing Modes
+* Hover over _Projects_ and click _Add New_ where you will be redirected to a screen similar to the one we worked with during the _Blog Post_ tutorial.
+* The editor which you wrote the bulk of your _Blog Post_ in previously is actually capable of different writing modes:
+
+![Rich text editor mode](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorRichText.png)
+#### Rich Text
+* Rich text is the default mode activated when you land on an _Add New_ page. If you’ve ever used a word processor, such as Microsoft Word or Google Docs, you may find this quite similar.
+   * Rich text allows you to use the editor’s toolbar to control the presentation of your text.
+   * Common keyboard shortcuts, such crtl+b / cmd+b are also supported here (depending on your computer’s operating system).
+
+![Markdown editor mode](https://github.com/ryanachten/Hiko/blob/master/wp-
+content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorMarkdown.png)
+#### Markdown
+* By swapping to the _Text_ tab of the editor (_Visual_ being reserved for rich text), you can begin to work in a form of markup language called Markdown. Markdown is a popular method of writing on the internet, as your writing is no longer impeded by clicking buttons or your hands leaving the keyboard. If you’ve ever written on platforms such as Medium, you may be familiar with this approach.
+   * The Markdown syntax is too big to discuss in the context of this tutorial. Check out our _Writing Guides_ page for handy resources on the topic.
+
+![HTML editor mode](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorHtml.png)
+#### HTML
+* The _Text_ tab of the editor allows for another markup language: the Hypertext Markup Language, or simply ‘HTML’. HTML provides the scaffolding for websites on the internet, so it is certainly useful to understand. While slightly more complex than Markdown, the syntax for HTML has a very low learning curve.
+   * Similar to Markdown, the syntax for HTML exceeds the scope of this tutorial. Refer to our Writing Guides for further information.
+   * **Nerd Note:** JavaScript is escaped and rendered as plain text for security reasons. Inline CSS, however, is largely supported.
+
+### Excerpt
+* A feature somewhat important to _Projects_ and _Series_ (which we will be covering soon) is an _Excerpt_. An excerpt acts as a foreword to the article you have written, to help entice readers to engage with your material. If you’re writing a scholarly article, a short abstract could also be included here.
+![Excerpt editor field](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_Excerpt.png)
+   * You should be able to see this box below the editor; if not, go to the _Screen Options_ dropdown and click the appropriate checkbox (excerpts can be enabled in the same manner for _Blog Posts_).
+
+### Collaboration
+#### Requesting a co-author
+* Creativity through collaboration is an important aspect of the Hiko platform. If you want to work alongside a friend or colleague on this _Project_, add any initial content you want to start the article with and save it as a draft (via the _Save Draft_ button). Be sure to add important information such as a title and courses to make it easier for your editor to find.
+* Once you’re satisfied, contact your editor with: (*required)
+   * *The name of the Hiko user you would like to collaborate with
+   * *The type of article (_Blog Post_, _Project_, or _Series_)
+   * *The title of your article you would like them to co-author
+   * Any courses the article is associated with
+* **Note:** before sending your request, be sure to save your draft and exit out of the article. 
+If you are writing when the editor attempts to add a co-author, you may be kicked off the article; the article should automatically save-  however, it is better to be safe than sorry.
+* If you see the warning _‘*Name of editor* is currently editing’_ above your article in _All Posts/Projects/Series_ - avoid editing the article; they are probably adding your co-author, or reviewing your work.
+![Editor is currently editing warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_CoauthorEditorEditing.png)
+* Once you see your co-author listed as an _Author_ of the article, you will know that your collaborator has been successfully added.
+![Author successfully added](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_CoauthorAuthorAdded.png)
+* **Note:** collaborators on the Hiko system can’t simultaneously edit the same document.
+   * If this is a necessary aspect of your workflow, consider writing the bulk of the article using a platform such as Google Docs and pasting content into Hiko.
+   * If a user is currently editing a document you are a co-author on, you will be able to tell from the _All Posts/Projects/Series_ page.
+![User already editing the document warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorEditLink.png)
+   * In the event you need to access the document, regardless of a peer having the document open, click on the _Edit link_ anyway. You will then be prompted with the following message. It should be safe to press _Take Over_ as the author’s work will be saved automatically.
+![Author is currently editing warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorCurrentlyEditting.png)
+* **Note:** articles that you have not created yourself but are collaborating on will appear under the _All_ tab, as opposed to the _Mine_ tab which you are presented by default.
+
+#### Communication
+* You can communicate ideas and suggestions to your collaborators directly inside of the Hiko system without resorting to third-party systems. Simply locate the _Editorial Comments_ section at the bottom of the _Add New_ page and click _Respond to this Post_.
+* Additionally, this same system can be used to communicate with editors, who may use these comments to suggest changes and ideas prior to the article’s publication.
+![Editorial comments field box](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorialComments.png)
+
+### Revisions
+* There may come a time where you or your collaborators have made changes to your article which you no longer feel are appropriate. In these situations, you can use the _Revision_ tool to compare and contrast changes made to the document and restore previous versions of the article.
+![Revisions link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_RevisionsLink.png)
+   * To do so, click the _Browse_ link next to the _Revisions_ section of the _Publish_ box.
+![Revisions tool screen](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_RevisionsScreen.png)
+   * You will then be presented with a screen where new content is highlighted in green, while any removed content is highlighted in red (unchanged content has no background).
+   * You can slide through various changes to the document using the slider at the top of the page and restore them using the Restore This Revision button.
+
+***
