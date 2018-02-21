@@ -110,8 +110,7 @@ If you ever want to go back and edit a previous post, check its status, or view 
    * Rich text allows you to use the editor’s toolbar to control the presentation of your text.
    * Common keyboard shortcuts, such crtl+b / cmd+b are also supported here (depending on your computer’s operating system).
 
-![Markdown editor mode](https://github.com/ryanachten/Hiko/blob/master/wp-
-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorMarkdown.png)
+![Markdown editor mode](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorMarkdown.png)
 #### Markdown
 * By swapping to the _Text_ tab of the editor (_Visual_ being reserved for rich text), you can begin to work in a form of markup language called Markdown. Markdown is a popular method of writing on the internet, as your writing is no longer impeded by clicking buttons or your hands leaving the keyboard. If you’ve ever written on platforms such as Medium, you may be familiar with this approach.
    * The Markdown syntax is too big to discuss in the context of this tutorial. Check out our _Writing Guides_ page for handy resources on the topic.
