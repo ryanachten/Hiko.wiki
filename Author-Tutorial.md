@@ -172,7 +172,7 @@ If you are writing when the editor attempts to add a co-author, you may be kicke
 * In fact, all of the fields are exactly the same as those available for a Project, with one major addition:
 ![Series components field](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_SeriesComponents.png)
    * Using the _Series Components_ panel, we can add the various _Blog Posts_, _Projects_, or even other _Series_ which comprise this _Series_. The list to left are the articles we are able to add, while the (empty) list to the right are the _Series_ components.
-   * To add a component, we can hover over one of the items in the list and press the **+** button
+   * To add a component, we can hover over one of the items in the list and press the **+** button\
 ![Add Series component button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_SeriesComponentAdd.png)
    * To remove a component, we can hover over the item again and select the **-** button
 ![Remove Series component button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_SeriesComponentMinus.png)
