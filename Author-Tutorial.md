@@ -70,3 +70,30 @@ Now that you’ve got a feel for how Hiko works, let's get into some actual writ
 
 ***
 
+## Creating a Blog Post
+* The first type of article we’re going to start off with is a _Blog Post_. Let’s navigate there by hovering over the _Posts_ icon and clicking on _Add New_.
+![Add new post link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_PostNav.png)
+
+### Editor Overview
+* Before we get writing, let’s go over what the various boxes refer to. Fortunately, these are largely the same across all of the types of articles available in Hiko. 
+![Add new post screen](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_PostPage.png)
+   * _Title_ - title of the post
+   * _Editor_ - used for writing the bulk of the content of the post; we’ll talk about this later
+   * _Citations_ - be sure to include here any references to external sources or media you may have used during the creation of your post. Be sure to check with your editor as to the style guide you are expected to follow here (i.e. APA, MLA, etc.).
+   * _Publish_ - here is where you can see the status of your post and, when it is ready, submit it for review by an editor.
+   * _Featured Image_ - click on this link to upload a header image relevant to the premise of your post.
+      * Ideally these images should be of good resolution (at least 1000px wide and 500px high).
+      * Be sure to comply with copyright restrictions when selecting images you have not produced (see our _Media Guide_ for creative common sources).
+      * **Note**: to make sure your article looks great, a featured image is required before you are able to submit for review.
+   * _Courses_ - be sure to include any academic courses this post was produced as part of.
+   * _Categories_ - if you feel that this post aligns with any of the categories provided, you can add them to aid discoverability.
+   * _Tags_ - Similar to tags (or ‘keywords’) serve to aid discoverability and aid contextualisation of the post.
+
+Now that we know what the various boxes and buttons do, feel free to go ahead and write your first _Blog Post_. Once you’re satisfied with your work, go ahead and submit it for review.
+
+If you ever want to go back and edit a previous post, check its status, or view all of your posts at once, you can access this by clicking the _All Posts_ sidebar link.
+![Edit post page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_PostEdit.png)
+
+***
+
+## Creating a Project
