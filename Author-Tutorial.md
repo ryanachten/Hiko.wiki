@@ -145,7 +145,6 @@ If you are writing when the editor attempts to add a co-author, you may be kicke
    * If a user is currently editing a document you are a co-author on, you will be able to tell from the _All Posts/Projects/Series_ page.
 ![User already editing the document warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorEditLink.png)
    * In the event you need to access the document, regardless of a peer having the document open, click on the _Edit link_ anyway. You will then be prompted with the following message. It should be safe to press _Take Over_ as the author’s work will be saved automatically.
-
 ![Author is currently editing warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorCurrentlyEditting.png)
 * **Note:** articles that you have not created yourself but are collaborating on will appear under the _All_ tab, as opposed to the _Mine_ tab which you are presented by default.
 
