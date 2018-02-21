@@ -155,8 +155,7 @@ If you are writing when the editor attempts to add a co-author, you may be kicke
 ![Editorial comments field box](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_EditorialComments.png)
 
 ### Revisions
-* There may come a time where you or your collaborators have made changes to your article which you no longer feel are appropriate. In these situations, you can use the _Revision_ tool to compare and contrast changes made to the document and restore previous versions of the article.
-
+* There may come a time where you or your collaborators have made changes to your article which you no longer feel are appropriate. In these situations, you can use the _Revision_ tool to compare and contrast changes made to the document and restore previous versions of the article.\
 ![Revisions link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_RevisionsLink.png)
    * To do so, click the _Browse_ link next to the _Revisions_ section of the _Publish_ box.
 ![Revisions tool screen](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_RevisionsScreen.png)
