@@ -162,3 +162,43 @@ If you are writing when the editor attempts to add a co-author, you may be kicke
    * You can slide through various changes to the document using the slider at the top of the page and restore them using the Restore This Revision button.
 
 ***
+
+## Creating a Series
+* The final type of article Hiko provides are _Series_; using _Series_ we can create articles comprised of multiple articles centred around a theme or topic.
+
+### Series Components
+* Hover over _Series_ and click _Add New_ where you will be redirected to a screen similar to the one we working with in the other tutorials.
+* Using the editor, we can provide the body content of the _Series_; perhaps to discuss its premise, or to add content unique to the _Series_.
+* In fact, all of the fields are exactly the same as those available for a Project, with one major addition:
+![Series components field](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_SeriesComponents.png)
+   * Using the _Series Components_ panel, we can add the various _Blog Posts_, _Projects_, or even other _Series_ which comprise this _Series_. The list to left are the articles we are able to add, while the (empty) list to the right are the _Series_ components.
+   * To add a component, we can hover over one of the items in the list and press the **+** button
+![Add Series component button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_SeriesComponentAdd.png)
+   * To remove a component, we can hover over the item again and select the **-** button
+![Remove Series component button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_SeriesComponentMinus.png)
+   * We can reorder these components by hovering over one of the items and drag-and-dropping it in place.
+   * Later, when we have produced a lot of different articles, it may become cumbersome to simply scroll and find what you’re looking for. In this case, we can simply filter by article type or search for the title of the desired article
+![Filter Series components dropdown](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_SeriesComponentFilter.png)
+   * **Note:** only articles on which we are an author or co-author are available for us to add to a series.
+      * Additionally, only articles which are **published** will be published along with the article, however, unpublished _Series_ components can still be submitted for review.
+
+### Including Media
+* Be it a video, an image or a map, the majority of media out there is able to be integrated into a _Blog Post, Project_, or _Series_ by Hiko in one form or another. This is especially important in _Projects_ and _Series_, where multimedia works are encouraged. Depending on the type of media you are wanting to integrate into your works, there are one of two approaches.
+
+#### Images
+* Images can be inserted directly into an article via Hiko’s _Media Library_, via the _Add Media_ button. Here you can upload or add existing media up to 5MB in size.
+![Add image to Media Library button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_MediaAddToLibrary.png)
+
+#### Anything else
+* Anything other than images need to be embedded using third-party providers (i.e. Youtube or Vimeo for video or Google Maps for maps). See our Media Guide for further information about supported embeds.
+   * While some embeds will work if copied and pasted into the editor using the rich text _Visual_ mode, a safer approach is to paste the embed snippet using the _Text_ mode:
+![Media embed snippet](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_MediaEmbedSnippet.png)
+   * Once the embed snippet has been pasted, you can switch back to Visual to see the rendered result:
+![Media embed rendered](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_MediaEmbedRendered.png)
+
+You should be pretty familiar with the other boxes present in the _Add New_ screen, so go forth and create your first _Series_ and, when you’re ready, submit it to review by your editor.
+
+Once your editor has published a _Blog Post, Project_, or _Series_, meet back with us at the next tutorial for some final notes.
+
+***
+
