@@ -1,6 +1,6 @@
 # Author Tutorial
 
-## Quicklinks
+## Outline
 1. **[Getting Setup](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#getting-setup)**
    * [Logging into Hiko](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#logging-into-hiko)
    * [Customising Your Profile](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#customising-your-profile)
