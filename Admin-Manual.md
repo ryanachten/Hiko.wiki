@@ -51,7 +51,7 @@ The main user task you will have to deal with as an admin is setting up user acc
 ### Removing Users
 * Sometimes users may no longer be using the Hiko system and need to be removed. To do so, simply access the _All Users_ scene discussed above and hover over the user in question. _Click the Delete_ link.
 ![Remove users link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditUserAllUsers.png)
-* You will then be presented with a screen asking what Hiko should do with the deleted user’s content. Generally, you will want to click Delete all content and not attribute it to another user.
+* You will then be presented with a screen asking what Hiko should do with the deleted user’s content. Generally, you will want to click Delete all content and not attribute it to another user.\
 ![Delete users page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_DeleteUserInfo.png)
 
 ***
