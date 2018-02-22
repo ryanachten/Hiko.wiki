@@ -105,8 +105,8 @@ For a co-author to another author’s article (be it a _Blog Post, Project_, or 
 ***
 
 ## Managing Categories
-The process for managing categories is exactly the same as the approach we just discussed for managing courses. To access the category page, simply hover over one of the Posts, Projects, or Series options on the sidebar menu and click on the link Categories. Again, it doesn’t matter which article type this is done through - the course which is created will be available for all types of article.
-
-To avoid repetition, follow the steps described in Managing Courses for adding, editing and removing categories
-
+The process for managing categories is exactly the same as the approach we just discussed for managing courses.
+* To access the category page, simply hover over one of the _Posts, Projects_, or _Series_ options on the sidebar menu and click on the link _Categories_. Again, it doesn’t matter which article type this is done through - the course which is created will be available for all types of article.
+![Categories link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CategoriesLink.png)
+To avoid repetition, follow the steps described in _Managing Courses_ for adding, editing and removing categories
 
