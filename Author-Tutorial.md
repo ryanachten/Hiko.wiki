@@ -5,7 +5,7 @@
    * [Logging into Hiko](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#logging-into-hiko)
    * [Customising Your Profile](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#customising-your-profile)
    * [Accessing Your Dashboard](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#accessing-your-dashboard)
-      * [Types of articles](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#accessing-your-dashboard)
+      * [Types of articles](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#types-of-articles)
       * [Editorial Workflow](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#editorial-workflow)
 2. **[Creating a Blog Post](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#creating-a-blog-post)**
    * [Editor Overview](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#editor-overview)
