@@ -59,23 +59,26 @@ If there are changes to be made to the article before it can be published, you c
 ***
 
 ## Adding a Co-Author
-For a co-author to another author’s article (be it a Blog Post, Project, or Series), the creator of the project needs to contact you with the following information: (*required)
-*The name of the Hiko user you would like to collaborate with
-*The type of article (Blog Post, Project, or Series)
-*The title of your article you would like them to co-author
-Depending on the type of article you can then navigate to All Posts/Projects/Series (in this example the request is for a collaborative Project)
+For a co-author to another author’s article (be it a _Blog Post, Project_, or _Series_), the creator of the project needs to contact you with the following information: (*required)
+* *The name of the Hiko user you would like to collaborate with
+* *The type of article (_Blog Post, Project_, or _Series_)
+* *The title of your article you would like them to co-author
 
-Search the name of the article, filter by author name, or by course (if supplied) to find the article in question
-Once you have located the article, hover over the article and click the Edit link
+* Depending on the type of article you can then navigate to _All Posts/Projects/Series_ (in this example the request is for a collaborative Project)
+![All Projects page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorAllProjects.png)
+   * Search the name of the article, filter by author name, or by course (if supplied) to find the article in question
+* Once you have located the article, hover over the article and click the _Edit_ link
+![Edit article link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorEditLink.png)
+* If an author is currently editing the article, you will be prompted with the following message. It should be safe to press _Take Over_ as the author’s work will be saved automatically
+![Author is currently editing warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorCurrentlyEditting.png)
+* Locate the _Authors_ box at the bottom of the page and begin typing the name of the author to be added as a co-author. When the appropriate name is presented, click the link to confirm the addition
+![Co-authors input field](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorAuthorsBox.png)
+* **Important**: once the necessary co-authors have been added, be sure to click the _Save Draft_ button in the Publish box at the top of the page. Exit out of the article screen once you have completed the additions (to prevent the article appearing ‘locked’).
+![Save draft button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoauthorSaveDraft.png)
 
-If an author is currently editing the article, you will be prompted with the following message. It should be safe to press Take Over as the author’s work will be saved automatically
+***
 
-Locate the Authors box at the bottom of the page and begin typing the name of the author to be added as a co-author. When the appropriate name is presented, click the link to confirm the addition
-
-Important: once the necessary co-authors have been added, be sure to click the Save Draft button in the Publish box at the top of the page. Exit out of the article screen once you have completed the additions (to prevent the article appearing ‘locked’).
-
-
-Managing Courses
+## Managing Courses
 Adding a Course
 To add a course, simply hover over one of the Posts, Projects, or Series options on the sidebar menu and click on the link Courses. It doesn’t matter which article type this is done through - the course which is created will be available for all types of article.
 
