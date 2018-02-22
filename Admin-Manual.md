@@ -46,33 +46,36 @@ The main user task you will have to deal with as an admin is setting up user acc
 * The information discussed above can be changed at any time via the _All Users_ page
 ![All user link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditUserAllUserLink.png)
 * You will then be redirected to the _All Users_ page. Here you will need to locate the user whose information you would like to edit (users can be searched for, or filtered by role). Hover over the user in question and click the _Edit_ link
-![All users page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditUserAllUsers.png)
+![Edit users link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditUserAllUsers.png)
  
-Removing Users
-Sometimes users may no longer be using the Hiko system and need to be removed. To do so, simply access the All Users scene discussed above and hover over the user in question. Click the Delete link.
+### Removing Users
+* Sometimes users may no longer be using the Hiko system and need to be removed. To do so, simply access the _All Users_ scene discussed above and hover over the user in question. _Click the Delete_ link.
+![Remove users link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditUserAllUsers.png)
+* You will then be presented with a screen asking what Hiko should do with the deleted user’s content. Generally, you will want to click Delete all content and not attribute it to another user.
+![Delete users page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_DeleteUserInfo.png)
 
-You will then be presented with a screen asking what Hiko should do with the deleted user’s content. Generally, you will want to click Delete all content and not attribute it to another user.
- 
+***
 
-
-Updating WordPress
+## Updating WordPress
 Hiko is built on top of the WordPress content management system. WordPress is frequently updated to improve features, fix bugs, and prevent security vulnerabilities.
+
 To ensure that Hiko is secure and performant, it is important that its WordPress core is kept up-to-date. Fortunately, the process is remarkably simple:
 
-You will first be notified that an update is available through an alert in the dashboard
+* You will first be notified that an update is available through an alert in the dashboard
+![WordPress updates alter](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_UpdateWpAlert.png)
+   * Click the link _Please Update Now_ or select _Updates_ from the sidebar menu
+* This will redirect you to the _WordPress Updates_ page. Click the button _Update Now_ to proceed with the installation
+![WordPress update page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_UpdateWpPage.png)
+* While you see the following scene, WordPress is being updated
+![WordPress updating page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_UpdateWpUpdating.png)
+* When the installation is complete, you will see the following screen
+![WordPress update complete page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_UpdateWpComplete.png)
 
-Backup WordPress?
-Click the link Please Update Now or select Updates from the sidebar menu
-This will redirect you to the WordPress Updates page. Click the button Update Now to proceed with the installation
+**Important:** while every measure has been taken to ensure Hiko’s stability, WordPress updates can introduce factors we were unable to foresee at the time of Hiko’s development. If you, or any of your users, notice anything strange occurring after a WordPress update, please log a bug via our GitHub repository.
 
-While you see the following scene, WordPress is being updated
-When the installation is complete, you will see the following screen
+***
 
-
-Important: while every measure has been taken to ensure Hiko’s stability, WordPress updates can sometimes introduce factors we were unable to foresee at the time of Hiko’s development. If you, or any of your users, notice anything strange occurring after a WordPress update, please log a bug via our GitHub repository (see Developer Documentation below)
-
-
-Updating Plugins
+## Updating Plugins
 In addition to using WordPress as its core, Hiko relies on a number of plugins to function as expected. These plugins are also often updated, sometimes in response to WordPress updating, to improve existing functionality, or introduce new features.
 As an admin, you will also be responsible for making sure that Hiko’s plugins are also up-to-date. Similar, to updating the WordPress core, the process is very simple.
 You will be able to see if any plugins require updating when a red circle appears next to the Plugins section on the sidebar. Hover over the link and select Installed Plugins
