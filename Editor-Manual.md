@@ -50,7 +50,7 @@ Before an author can have their Blog Post, Project, or Series become publicly ac
    * There may be cases where this commenting is too indirect for effective communication. For example, in the case where you want to comment on a specific line of text, writing comments inline maybe more effective.
       * Be sure to be clear where these comments have been made - changing the colour of the text to something obvious might be a good idea
 ![Inline editorial comments](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_EditorCommentsInline.png)
-* You will also want to change the status of the article back to _Draft_ to allow the author to re-submit once they have made the appropriate alterations. To do so, click the _Edit_ link next to the _Status_ field in the _Publish_ box.\ 
+* You will also want to change the status of the article back to _Draft_ to allow the author to re-submit once they have made the appropriate alterations. To do so, click the _Edit_ link next to the _Status_ field in the _Publish_ box.\
 ![Article status link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishStatusLink.png)
    * Select _Draft_ from the dropdown and press OK\
 ![Article status dropdown](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishStatusDropdown.png)
