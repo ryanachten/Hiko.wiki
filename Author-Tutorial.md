@@ -1,8 +1,8 @@
 # Author Tutorial
 
 ## Quicklinks
-1. **Getting Setup**
-   * Logging into Hiko
+1. **[Getting Setup](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#getting-setup)**
+   * [Logging into Hiko](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#logging-into-hiko)
    * Customising Your Profile
    * Accessing Your Dashboard
       * Types of articles
