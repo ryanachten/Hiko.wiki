@@ -40,7 +40,7 @@ Before an author can have their Blog Post, Project, or Series become publicly ac
 * Once on the _All Posts_ page, you can find the articles awaiting review by clicking the _Pending_ link
 ![All posts page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishAllPending.png)
    * In the case that you are looking for a specific article, you can use the search field to filter by the title of an article
-* By clicking on an article you would like to review, you will be presented with the content of the article. If you deem the article to be fit for publication, the article can be published by clicking the _Publish_ button
+* By clicking on an article you would like to review, you will be presented with the content of the article. If you deem the article to be fit for publication, the article can be published by clicking the _Publish_ button\
 ![Publish article button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishPublishButton.png)
 
 ### Requesting Changes
