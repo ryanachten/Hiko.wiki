@@ -79,30 +79,32 @@ For a co-author to another author’s article (be it a _Blog Post, Project_, or 
 ***
 
 ## Managing Courses
-Adding a Course
-To add a course, simply hover over one of the Posts, Projects, or Series options on the sidebar menu and click on the link Courses. It doesn’t matter which article type this is done through - the course which is created will be available for all types of article.
+### Adding a Course
+* To add a course, simply hover over one of the _Posts, Projects_, or _Series_ options on the sidebar menu and click on the link _Courses_. It doesn’t matter which article type this is done through - the course which is created will be available for all types of article.
+![Add courses link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoursesLink.png)
+* You will then be redirected to the Courses management page, containing a series of fields.
+![Add courses page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoursesPage.png)
+   * A good rule of thumb when creating courses is being consistent to help ensure intuitive user experience. Some guidelines for these fields are discussed below:
+      * _Name:_ name of the course. The naming structure adopted here is the course code followed by the title of the paper.
+      * _Slug:_ reference code for accessing the course.
+         * **Important:** this must be URL friendly, containing no spaces or ampersands. Underscores and hyphens are recommended for separating characters.
+      * _Parent Course:_ ignore, this is irrelevant for most use cases.
+      * _Description:_ description of the course. Keep this concise and clear.
+* When you are satisfied with the course details, go ahead and click Add new Course
 
-You will then be redirected to the Courses management page, containing a series of fields.
-A good rule of thumb when creating courses is being consistent to help ensure intuitive user experience. Some guidelines for these fields are discussed below:
+### Editing a Course
+* To edit the details of a course, simply hover over the course in question and click the _edit_ link
+![Edit courses link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoursesEditLink.png)
+* You will then be redirected to the _Edit Course_ page, where you can modify the necessary details. Once you are satisfied, click the _Update_ button
+![Edit courses page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoursesEditPage.png)
 
-Name: name of the course. The naming structure adopted here is the course code followed by the title of the paper.
-Slug: reference code for accessing the course.
-Important: this must be URL friendly, containing no spaces or ampersands. Underscores and hyphens are recommended for separating characters.
-Parent Course: ignore, this is irrelevant for most use cases.
-Description: description of the course. Keep this concise and clear.
-When you are satisfied with the course details, go ahead and click Add new Course
+### Removing a Course
+* To remove a course, simply hover over the course to be removed and select _Delete_
+![Delete courses link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_CoursesEditLink.png)
 
-Editing a Course
-To edit the details of a course, simply hover over the course in question and click the edit link
+***
 
-You will then be redirected to the Edit Course page, where you can modify the necessary details. Once you are satisfied, click the Update button
-
-
-Removing a Course
-To remove a course, simply hover over the course to be removed and select Delete
-
-
-Managing Categories
+## Managing Categories
 The process for managing categories is exactly the same as the approach we just discussed for managing courses. To access the category page, simply hover over one of the Posts, Projects, or Series options on the sidebar menu and click on the link Categories. Again, it doesn’t matter which article type this is done through - the course which is created will be available for all types of article.
 
 To avoid repetition, follow the steps described in Managing Courses for adding, editing and removing categories
