@@ -83,9 +83,9 @@ As an admin, you will also be responsible for making sure that Hiko’s plugins 
 * You will be able to see if any plugins require updating when a red circle appears next to the Plugins section on the sidebar. Hover over the link and select _Installed Plugins_
 ![Installed plugins link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_UpdatePluginLink.png)
 * You will then be redirected to the _Plugins_ page. The plugin(s) requiring an update will appear with a yellow alert below their description. Click the _update now_ link
-* The alert will change to the following while the update is in progress
+* The alert will change to the following while the update is in progress\
 ![Plugin updating alert](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_UpdatePluginUpdating.png)
-* When the update is complete, the alert should display:
+* When the update is complete, the alert should display:\
 ![Plugin update complete warning](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_UpdatePluginComplete.png)
 
 ***
