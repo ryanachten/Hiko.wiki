@@ -39,24 +39,26 @@ Before an author can have their Blog Post, Project, or Series become publicly ac
 ![All posts page link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishAllPosts.png)
 * Once on the _All Posts_ page, you can find the articles awaiting review by clicking the _Pending_ link
 ![All posts page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishAllPending.png)
-In the case that you are looking for a specific article, you can use the search field to filter by the title of an article
-By clicking on an article you would like to review, you will be presented with the content of the article. If you deem the article to be fit for publication, the article can be published by clicking the Publish button
+   * In the case that you are looking for a specific article, you can use the search field to filter by the title of an article
+* By clicking on an article you would like to review, you will be presented with the content of the article. If you deem the article to be fit for publication, the article can be published by clicking the _Publish_ button
+![Publish article button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishPublishButton.png)
 
+### Requesting Changes
+* If there are changes to be made to the article before it can be published, you can communicate issues or comments to the author in a couple of ways:
+   * One 'non-invasive' approach is to use the internal commenting system Hiko provides. Find the _Editorial Comments_ section at the bottom of the page and click _Respond_ to this Post. Comments themselves can be responded to by hovering over the comment in question.
+![Editorial comments](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_EditorComments.png)
+   * There may be cases where this commenting is too indirect for effective communication. For example, in the case where you want to comment on a specific line of text, writing comments inline maybe more effective.
+      * Be sure to be clear where these comments have been made - changing the colour of the text to something obvious might be a good idea
+![Inline editorial comments](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_EditorCommentsInline.png)
+* You will also want to change the status of the article back to _Draft_ to allow the author to re-submit once they have made the appropriate alterations. To do so, click the _Edit_ link next to the _Status_ field in the _Publish_ box. 
+![Article status link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishStatusLink.png)
+   * Select _Draft_ from the dropdown and press OK\
+![Article status dropdown](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/EditorTutorial/Hiko_Tut_PublishStatusDropdown.png)
+   * Press _Save the Draft_ to save your changes and exit the article to make the article accessible to its author
 
-Requesting Changes
-If there are changes to be made to the article before it can be published, you can communicate issues or comments to the author in a couple of ways:
-One non-invasive approach is to use the internal commenting system Hiko provides. Find the Editorial Comments section at the bottom of the page and click Respond to this Post. Comments themselves can be responded to by hovering over the comment in question.
+***
 
-There may be cases where this commenting is too indirect for effective communication. For example, in the case where you want to comment on a specific line of text, writing comments inline maybe more effective.
-Be sure to be clear where these comments have been made - changing the colour of the text to something obvious might be a good idea
-
-You will also want to change the status of the article back to Draft to allow the author to re-submit once they have made the appropriate alterations. To do so, click the Edit link next to the Status field in the Publish box. 
-
-Select Draft from the dropdown and press OK
-
-Press Save the Draft to save your changes and exit the article to make the article accessible to its author
-
-Adding a Co-Author
+## Adding a Co-Author
 For a co-author to another author’s article (be it a Blog Post, Project, or Series), the creator of the project needs to contact you with the following information: (*required)
 *The name of the Hiko user you would like to collaborate with
 *The type of article (Blog Post, Project, or Series)
