@@ -90,17 +90,18 @@ As an admin, you will also be responsible for making sure that Hiko’s plugins 
 
 ***
 
-Updating Page Content
+## Updating Page Content
 A situation may arise where you would like to be able to alter the information provided on one of Hiko’s main pages, such as About, Legal, Contact, or even one of the Help pages.
-To do so, hover over the Pages link on the sidebar and click All Pages
+* To do so, hover over the _Pages_ link on the sidebar and click _All Pages_
+![Edit pages link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditPagesLink.png)
+* Hover over the page you would like to edit and click the _Edit_ link
+![All pages page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditPagesAllPages.png)
+* Use the editor to make your necessary alterations
+![Edit pages page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditPage.png)
+* Once you are satisfied with the change you have made, press _Update_ to confirm them
+![Update page content button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditPagesUpdate.png)
 
-Hover over the page you would like to edit and click the Edit link
-
-Use the editor to make your necessary alterations
-
-Once you are satisfied with the change you have made, press Update to confirm them
-
-
+***
 
 Featured Article
 On the Hiko landing page, one article (Blog Post, Project, or Series) is used for the header splash. This article should be a testament to the quality of user content produced through Hiko and have a high quality featured image.
