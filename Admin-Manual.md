@@ -103,22 +103,24 @@ A situation may arise where you would like to be able to alter the information p
 
 ***
 
-Featured Article
+## Featured Article
 On the Hiko landing page, one article (Blog Post, Project, or Series) is used for the header splash. This article should be a testament to the quality of user content produced through Hiko and have a high quality featured image.
+![Featured article on home page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticle.png)
 
-As an admin, you have the ability to change which article is featured here by first accessing the All Pages page
+* As an admin, you have the ability to change which article is featured here by first accessing the _All Pages_ page
+![Edit pages link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditPagesLink.png)
+* Hover over the Home list item and click _Edit_\
+![Edit home page link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticleHomePage.png)
+* You will see near the top of the page a section called _Featured Article_. Before adding a new article, you will need to remove the existing article from the column on the right. Hover over the current article and press the - button
+![Remove featured article](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticleRemove.png)
+* Now you can use the dialogue box to filter by article type or search for an article’s title to find the work you would like to promote
+![Filter for featured article dropdown](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticleFilter.png)
+* Once you have located the article you would like to promote, hover over the list item and press the + button
+![Add featured article button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticleAdd.png)
+* To confirm your selection, press the _Update_ button in the _Publish_ box
+![Update featured article button](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticleUpdate.png)
 
-Hover over the Home list item and click Edit
-
-You will see near the top of the page a section called Featured Article. Before adding a new article, you will need to remove the existing article from the column on the right. Hover over the current article and press the - button
-
-Now you can use the dialogue box to filter by article type or search for an article’s title to find the work you would like to promote
-
-Once you have located the article you would like to promote, hover over the list item and press the + button
-
-To confirm your selection, press the Update button in the Publish box
-
-
+***
 
 Further Reading:
 Did we miss something? If so, we’ve compiled a few resources which hopefully be able to help you out.
