@@ -107,7 +107,7 @@ A situation may arise where you would like to be able to alter the information p
 On the Hiko landing page, one article (Blog Post, Project, or Series) is used for the header splash. This article should be a testament to the quality of user content produced through Hiko and have a high quality featured image.
 ![Featured article on home page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticle.png)
 
-* As an admin, you have the ability to change which article is featured here by first accessing the _All Pages_ page
+* As an admin, you have the ability to change which article is featured here by first accessing the _All Pages_ page\
 ![Edit pages link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_EditPagesLink.png)
 * Hover over the Home list item and click _Edit_\
 ![Edit home page link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AdminTutorial/Hiko_Tut_FeaturedArticleHomePage.png)
@@ -122,14 +122,17 @@ On the Hiko landing page, one article (Blog Post, Project, or Series) is used fo
 
 ***
 
-Further Reading:
+## Further Reading:
 Did we miss something? If so, we’ve compiled a few resources which hopefully be able to help you out.
 As we have mentioned throughout this manual, Hiko is built on top of WordPress, a content management system with extensive documentation and support networks.
-If you’re interested in learning more about WordPress, or we’ve overlooked something you need, take a look at Getting Started with WordPress
-If you have a simple question to ask, the following forums are generally very responsive:
-WordPress Support (various forums hosted by WordPress)
-WordPress Stack Exchange (NB: more development orientated)
 
-Developer Documentation
+If you’re interested in learning more about WordPress, or we’ve overlooked something you need, take a look at _Getting Started with WordPress_
+
+If you have a simple question to ask, the following forums are generally very responsive:
+[WordPress Support](https://wordpress.org/support/) (various forums hosted by WordPress)
+[WordPress Stack Exchange](https://wordpress.stackexchange.com/) (NB: more development orientated)
+
+### Developer Documentation
 If you’re a developer and are looking to extend Hiko, take a look the ReadMe at our GitHub repository to get started
+
 If you’ve uncovered a bug, or one has been introduced through WordPress / plugin updates, you can log this bug at our GitHub repository
