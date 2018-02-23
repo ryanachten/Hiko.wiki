@@ -129,8 +129,8 @@ As we have mentioned throughout this manual, Hiko is built on top of WordPress, 
 If you’re interested in learning more about WordPress, or we’ve overlooked something you need, take a look at _Getting Started with WordPress_
 
 If you have a simple question to ask, the following forums are generally very responsive:
-[WordPress Support](https://wordpress.org/support/) (various forums hosted by WordPress)
-[WordPress Stack Exchange](https://wordpress.stackexchange.com/) (NB: more development orientated)
+* [WordPress Support](https://wordpress.org/support/) (various forums hosted by WordPress)
+* [WordPress Stack Exchange](https://wordpress.stackexchange.com/) (NB: more development orientated)
 
 ### Developer Documentation
 If you’re a developer and are looking to extend Hiko, take a look the ReadMe at our GitHub repository to get started
