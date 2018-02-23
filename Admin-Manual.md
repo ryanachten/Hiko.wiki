@@ -122,7 +122,7 @@ On the Hiko landing page, one article (Blog Post, Project, or Series) is used fo
 
 ***
 
-## Further Reading:
+## Further Reading
 Did we miss something? If so, we’ve compiled a few resources which hopefully be able to help you out.
 As we have mentioned throughout this manual, Hiko is built on top of WordPress, a content management system with extensive documentation and support networks.
 
