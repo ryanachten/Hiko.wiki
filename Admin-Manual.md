@@ -126,7 +126,7 @@ On the Hiko landing page, one article (Blog Post, Project, or Series) is used fo
 Did we miss something? If so, we’ve compiled a few resources which hopefully be able to help you out.
 As we have mentioned throughout this manual, Hiko is built on top of WordPress, a content management system with extensive documentation and support networks.
 
-If you’re interested in learning more about WordPress, or we’ve overlooked something you need, take a look at _Getting Started with WordPress_
+If you’re interested in learning more about WordPress, or we’ve overlooked something you need, take a look at [_Getting Started with WordPress_](https://codex.wordpress.org/Getting_Started_with_WordPress)
 
 If you have a simple question to ask, the following forums are generally very responsive:
 * [WordPress Support](https://wordpress.org/support/) (various forums hosted by WordPress)
