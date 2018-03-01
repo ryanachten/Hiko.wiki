@@ -1,11 +1,11 @@
 # Admin Manual
 ## What’s an Admin?
-* Hiko’s system administrator sits outside of its editorial workflow, ensuring that the system is functioning appropriately and performing managerial tasks. As an admin, you have access to the highest degree of administrative features and are therefore responsible for a few important tasks:
-   * _Managing Users:_ users cannot simply sign up to the Hiko system. Instead, they have to be invited by admins such as yourself
-   * _Updating WordPress:_ Hiko is built on the WordPress content management system, the core of which occasionally needs updating
-   * _Updating Plugins:_ in addition to WordPress, Hiko relies on a number of important plugins to operate properly, these also need updating on occasion
-   * _Updating Page Content:_ updating content on Hiko’s main pages (i.e _About, Legal,_ etc.)
-   * _Featured Article:_ on the Hiko landing page, one article may be used for the main splash
+Hiko’s system administrator sits outside of its editorial workflow, ensuring that the system is functioning appropriately and performing managerial tasks. As an admin, you have access to the highest degree of administrative features and are therefore responsible for a few important tasks:
+*  _Managing Users:_ users cannot simply sign up to the Hiko system. Instead, they have to be invited by admins such as yourself
+*  _Updating WordPress:_ Hiko is built on the WordPress content management system, the core of which occasionally needs updating
+*  _Updating Plugins:_ in addition to WordPress, Hiko relies on a number of important plugins to operate properly, these also need updating on occasion
+*  _Updating Page Content:_ updating content on Hiko’s main pages (i.e _About, Legal,_ etc.)
+*  _Featured Article:_ on the Hiko landing page, one article may be used for the main splash
 
 We’ve also included some helpful additional resources at the end which may come in handy.
 
@@ -133,6 +133,6 @@ If you have a simple question to ask, the following forums are generally very re
 * [WordPress Stack Exchange](https://wordpress.stackexchange.com/) (NB: more development orientated)
 
 ### Developer Documentation
-If you’re a developer and are looking to extend Hiko, take a look the ReadMe at our GitHub repository to get started
+If you’re a developer and are looking to extend Hiko, take a look the ReadMe at our [GitHub](https://github.com/ryanachten/Hiko) repository to get started
 
-If you’ve uncovered a bug, or one has been introduced through WordPress / plugin updates, you can log this bug at our GitHub repository
+If you’ve uncovered a bug, or one has been introduced through WordPress / plugin updates, you can log this bug at our [GitHub issues](https://github.com/ryanachten/Hiko/issues)
