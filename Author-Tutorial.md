@@ -1,30 +1,5 @@
 # Author Tutorial
 
-## Outline
-1. **[Getting Setup](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#getting-setup)**
-   * [Logging into Hiko](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#logging-into-hiko)
-   * [Customising Your Profile](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#customising-your-profile)
-   * [Accessing Your Dashboard](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#accessing-your-dashboard)
-      * [Types of articles](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#types-of-articles)
-      * [Editorial Workflow](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#editorial-workflow)
-2. **[Creating a Blog Post](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#creating-a-blog-post)**
-   * [Editor Overview](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#editor-overview)
-3. **[Creating a Project](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#creating-a-project)**
-   * [Writing Modes](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#writing-modes)
-   * [Excerpt](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#excerpt)
-   * [Collaboration](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#collaboration)
-      * [Requesting a co-author](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#requesting-a-co-author)
-      * [Communication](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#communication)
-   * [Revisions](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#revisions)
-4. **[Creating a Series](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#creating-a-series)**
-   * [Series Components](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#series-components)
-   * [Including Media](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#including-media)
-5. **[Final Notes](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#final-notes)**
-   * [Setting Up Your Portfolio](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#setting-up-your-portfolio)
-      * [Featured Posts](https://github.com/ryanachten/Hiko/wiki/Author-Tutorial#featured-posts)
-
-***
-
 ## Getting Setup
 Before we get into writing some actual content using the Hiko system, we’re going to spend a few minutes showing you how to get your account and details setup.
 
@@ -44,7 +19,7 @@ Before we get into writing some actual content using the Hiko system, we’re go
 * Feel free to customise this how you see fit and scroll down and click _Update Profile_ to confirm your changes. Don’t worry about the _Featured Posts, Projects_ and _Series_ at this stage; we’ll come back to that once we’ve got some work to show.
 
 ### Accessing Your Dashboard
-* The _Dashboard_ is the landing page you may have been redirected to earlier after logging in. Here you are able to see the current status of your various articles. Before we get into actually creating some articles of our own, it might be a good idea to introduce some key concepts underlying the Hiko system.
+The _Dashboard_ is the landing page you may have been redirected to earlier after logging in. Here you are able to see the current status of your various articles. Before we get into actually creating some articles of our own, it might be a good idea to introduce some key concepts underlying the Hiko system.
 ![Hiko Dashboard page](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_DashboardWithContent.png)
 
 #### Types of articles
@@ -98,8 +73,9 @@ If you ever want to go back and edit a previous post, check its status, or view 
 ***
 
 ## Creating a Project
-* Since we have mastered the basics of writing with the Hiko system, we’re now going to go over creating a _Project_.
-* The functionality for _Projects_ is largely the same as what we just covered in our _Blog Post_ section, however, there are some areas we glossed over or specific to _Projects_ which we will discuss in this section.
+Since we have mastered the basics of writing with the Hiko system, we’re now going to go over creating a _Project_.
+
+The functionality for _Projects_ is largely the same as what we just covered in our _Blog Post_ section, however, there are some areas we glossed over or specific to _Projects_ which we will discuss in this section.
 
 ### Writing Modes
 * Hover over _Projects_ and click _Add New_ where you will be redirected to a screen similar to the one we worked with during the _Blog Post_ tutorial.
@@ -123,7 +99,7 @@ If you ever want to go back and edit a previous post, check its status, or view 
    * **Nerd Note:** JavaScript is escaped and rendered as plain text for security reasons. Inline CSS, however, is largely supported.
 
 ### Excerpt
-* A feature somewhat important to _Projects_ and _Series_ (which we will be covering soon) is an _Excerpt_. An excerpt acts as a foreword to the article you have written, to help entice readers to engage with your material. If you’re writing a scholarly article, a short abstract could also be included here.
+A feature somewhat important to _Projects_ and _Series_ (which we will be covering soon) is an _Excerpt_. An excerpt acts as a foreword to the article you have written, to help entice readers to engage with your material. If you’re writing a scholarly article, a short abstract could also be included here.
 ![Excerpt editor field](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/AuthorTutorial/Hiko_Tut_Excerpt.png)
    * You should be able to see this box below the editor; if not, go to the _Screen Options_ dropdown and click the appropriate checkbox (excerpts can be enabled in the same manner for _Blog Posts_).
 
@@ -165,7 +141,7 @@ If you are writing when the editor attempts to add a co-author, you may be kicke
 ***
 
 ## Creating a Series
-* The final type of article Hiko provides are _Series_; using _Series_ we can create articles comprised of multiple articles centred around a theme or topic.
+The final type of article Hiko provides are _Series_; using _Series_ we can create articles comprised of multiple articles centred around a theme or topic.
 
 ### Series Components
 * Hover over _Series_ and click _Add New_ where you will be redirected to a screen similar to the one we working with in the other tutorials.
@@ -184,7 +160,7 @@ If you are writing when the editor attempts to add a co-author, you may be kicke
       * Additionally, only articles which are **published** will be published along with the article, however, unpublished _Series_ components can still be submitted for review.
 
 ### Including Media
-* Be it a video, an image or a map, the majority of media out there is able to be integrated into a _Blog Post, Project_, or _Series_ by Hiko in one form or another. This is especially important in _Projects_ and _Series_, where multimedia works are encouraged. Depending on the type of media you are wanting to integrate into your works, there are one of two approaches.
+Be it a video, an image or a map, the majority of media out there is able to be integrated into a _Blog Post, Project_, or _Series_ by Hiko in one form or another. This is especially important in _Projects_ and _Series_, where multimedia works are encouraged. Depending on the type of media you are wanting to integrate into your works, there are one of two approaches.
 
 #### Images
 * Images can be inserted directly into an article via Hiko’s _Media Library_, via the _Add Media_ button. Here you can upload or add existing media up to 5MB in size.
