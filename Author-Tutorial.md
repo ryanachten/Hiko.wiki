@@ -1,5 +1,3 @@
-# Author Tutorial
-
 ## Getting Setup
 Before we get into writing some actual content using the Hiko system, we’re going to spend a few minutes showing you how to get your account and details setup.
 
