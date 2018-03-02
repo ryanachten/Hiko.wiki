@@ -45,4 +45,6 @@ If interactive learning comes easier to you, perhaps take a look at the codecade
 ***
 
 ## Citations
-Chances are, if you’re creating an article as part of a university course, then a formalised reference style should be used when referencing external sources. Fortunately, Victoria University of Wellington’s library has compiled an excellent array of resources for APA, Chicago, MLA, and NZLSG. See their Referencing and Citing guide for more information.
+Chances are, if you’re creating an article as part of a university course, then a formalised reference style should be used when referencing external sources.
+
+Fortunately, Victoria University of Wellington’s library has compiled an excellent array of resources for APA, Chicago, MLA, and NZLSG. See their _[Referencing and Citing](http://libguides.victoria.ac.nz/c.php?g=191240&p=1263543)_ guide for more information.
