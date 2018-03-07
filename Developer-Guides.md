@@ -35,3 +35,120 @@ To install Hiko via the command line, retaining the git repository information, 
    * Should return: _Your branch is up-to-date with ‘origin/master’._
 * Remove unneeded Hiko folder
   `rm -fr Hiko`
+
+***
+
+## Activating Hiko Theme
+* Login to the admin view and hover over the Appearance tab on the sidebar menu, clicking on the Themes link
+
+* You will then be redirected to the Themes page - here you should be able to see the Hiko theme available. Hover over the thumbnail and press Activate
+
+***
+
+## Setting Up Plugins
+Hiko is reliant on a number of plugins with specific settings to work properly. In this section, we will go through each of the plugins at the admin Plugins page and activate them with the necessary settings. First, hover over the Plugins tab on the admin sidebar menu and click Installed Plugins:
+
+	
+### Activate Plugins
+
+Activate the following plugins by clicking the Activate link:
+* Advanced Custom Fields
+* Co-Authors Plus
+* Edit Flow
+* JP Markdown	
+* Require Featured Image
+* WordPress Importer
+
+***
+
+## Importing Settings
+* The Wordpress file contains a lot of things to make the installation process a lot quicker, including Hiko pages, sample posts and field settings. To import these, first hover over Tools tab and click the Import link
+
+* Locate the Wordpress importer and press Run Importer
+
+* On the import page, press Choose File and select the hiko.wordpress.xml file which came with the .zip file you downloaded from Github (or cloned, depending on your manner of installation).
+
+   * Press Upload file and import
+
+***
+
+## Configure Settings
+
+The following settings marked with * are required. All other settings are recommended for our implementation of Hiko (deviating may disrupt theme appearance).
+
+### General
+* _Title_ - set to title of your site (i.e. Hiko)
+* _Tagline_ - set to the subtitle of site (i.e. Digital Publishing Platform)
+* _* New User Default Role_ - Author
+
+### Reading
+* _* Your homepage displays_
+   * _Homepage_ - Home
+   * _Posts page_ - Blog
+
+### Discussion
+* _Default article settings_ - deselect all
+
+### Permalinks
+* _Common Settings_ - Post name
+
+### Require Featured Image
+* _* Post Types that require featured images_ - Posts, Projects, Series
+* _* Minimum size of the featured images_
+   * _Width_ - 1000px
+   * _Height_ - 500px
+
+***
+
+## Configure Edit Flow
+* Locate the Edit Flow tab on the sidebar menu and click the Edit Flow link
+
+* Disable all features except Editorial Comments and User Groups
+* On Editorial Comments sections, click Choose Post Types. Enable comments for Posts, Projects and Series. Disable comments for Pages. Click Save Changes once you’re done.
+
+***
+
+## Setting Up Menus
+A final aspect of setting up Hiko is assigning pages to the top and footer navigation menus. Hover over the Appearance tab on the sidebar menu and click on the Menus link.
+
+* Be sure to activate Projects and Series in Screen Options at the top of the screen
+
+
+### Main Menu
+Main Menu requires the following pages:
+* _Blog_ (under the Pages dropdown)
+* _Projects_ (under the _Projects -> View All_ dropdown)
+* _Series_ (under the _Series -> View All_ dropdown)
+
+* _Display location_ should be set to _The Main Menu_
+
+### Footer Menu
+Footer Menu requires the following pages:
+* _Help_ (under the _Pages_ dropdown)
+* _Terms_ (under the _Pages_ dropdown)
+* _About_ (under the _Pages_ dropdown)
+* _Contact_ (under the _Pages_ dropdown)
+
+* _Display location_ should be set to Footer Links
+
+***
+
+## Editing Hiko Styles
+Hiko uses SCSS styles to aid maintainability, compiled to minified CSS for performance.
+
+First, make sure that SCSS is installed on your machine (check out the [Sass-lang](https://sass-lang.com/install) guide if you are unsure if SCSS/Sass is installed or are unsure how to install it)
+
+### Watching for style changes
+* The **input file** is located at:
+`*WordPress installation root*/wp-content/themes/hiko/assets/ss/style.scss`
+* The **output file** is located at:
+`*WordPress installation root*/wp-content/themes/hiko/assets/css/style.css`
+
+* To watch for changes and compile to minified css when changes are detected, we use the following scss command:
+`sass --watch /*WordPress installation root*/wp-content/themes/hiko/assets/ss/style.scss:/*WordPress installation root*/wp-content/themes/hiko/assets/css/style.css --style compressed`
+
+### Key files
+* The Hiko base file which contains all of the scss partial imports is called `_hiko.scss` located at `*WordPress installation root*/wp-content/themes/hiko/assets/scss/_hiko.scss`
+   * This is imported into the input scss file (`style.scss`), merged with Foundation and JointsWP styles.
+* Scss partials are structured per page and component for maintainability. These are located in the same directory as the base file: 
+`*WordPress installation root*/wp-content/themes/hiko/assets/scss/partials`
