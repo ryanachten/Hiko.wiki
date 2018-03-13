@@ -57,6 +57,7 @@ Hiko is reliant on a number of plugins with specific settings to work properly. 
 Activate the following plugins by clicking the Activate link:
 * Advanced Custom Fields
 * Co-Authors Plus
+* Duplicator
 * Edit Flow
 * JP Markdown	
 * Require Featured Image
