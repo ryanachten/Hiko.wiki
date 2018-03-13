@@ -77,7 +77,7 @@ Activate the following plugins by clicking the Activate link:
 ***
 
 ## Configure Settings
-![Settings link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/DeveloperDoc/Hiko_Tut_SettingsLink.png)
+![Settings link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/DeveloperDoc/Hiko_Tut_SettingsLink.png)\
 The following settings marked with * are required. All other settings are recommended for our implementation of Hiko (deviating may disrupt theme appearance).
 
 ### General
