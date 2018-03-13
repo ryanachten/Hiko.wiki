@@ -86,7 +86,7 @@ The following settings marked with * are required. All other settings are recomm
 * _* New User Default Role_ - Author
 
 ### Reading
-* _* Your homepage displays_
+* _* Your homepage displays_ - A static page (select below)
    * _Homepage_ - Home
    * _Posts page_ - Blog
 
