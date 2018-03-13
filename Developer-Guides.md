@@ -49,7 +49,7 @@ To install Hiko via the command line, retaining the git repository information, 
 ***
 
 ## Setting Up Plugins
-Hiko is reliant on a number of plugins with specific settings to work properly. In this section, we will go through each of the plugins at the admin Plugins page and activate them with the necessary settings. First, hover over the Plugins tab on the admin sidebar menu and click Installed Plugins:
+Hiko is reliant on a number of plugins with specific settings to work properly. In this section, we will go through each of the plugins at the admin Plugins page and activate them with the necessary settings. First, hover over the Plugins tab on the admin sidebar menu and click Installed Plugins:\
 ![Installed plugins link](https://github.com/ryanachten/Hiko/blob/master/wp-content/themes/hiko/assets/images/wiki/DeveloperDoc/Hiko_Tut_PluginsInstalledPluginsLink.png)
 	
 ### Activate Plugins
